@@ -1,0 +1,3 @@
+Timestamp,Filename,Verdict,Confidence,Probability,ProcessingTime
+2026-07-24 13:28:34,Screenshot 2026-07-24 at 1.28.19 PM.png,Real,50.43%,0.49573,0.6596s
+2026-07-24 13:29:03,Screenshot 2026-07-24 at 1.28.54 PM.png,Fake,50.14%,0.50135,0.2538s

@@ -1,0 +1,8 @@
+{
+    "capture_interval": 5.0,
+    "confidence_threshold": 50.0,
+    "enable_notifications": true,
+    "gpu_mode": false,
+    "screenshot_retention_days": 7,
+    "dark_mode": true
+}
